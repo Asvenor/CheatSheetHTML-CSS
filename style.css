@@ -1,0 +1,23 @@
+main {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+th, td {
+    border: 1px solid black;
+}
+
+#title {
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+th {
+    color: orange;
+}
+
+h1 {
+    font-family: cursive;
+    background-color: orange;
+    text-align: center;
+}
